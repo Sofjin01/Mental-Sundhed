@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mental sundhed</title>
+
+  <!--CSS-->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!--Google Fonts-->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="forside">
+  <!--Skip link (WCAG 2.4.1, 2.4.7)-->
+  <a href="#main" class="skip-link">Spring til hovedindhold</a>
+
+<header>
+  <nav aria-label="Hovednavigation">
+    <a href="index.html">
+      <img class="logo" src="img/Hoved.png" alt="Mental Sundhed, logo">
+    </a>
+
+<!-- Burger-menu ikon -->
+    <div class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+<!-- Menu -->
+    <ul id="nav-menu">
+      <li><a href="index.html" aria-current="page">Forside</a></li>
+      <li><a href="hjaelp.html">Hjælp</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Bannerbillede er dekorativt (WCAG 1.1.1) -->
+<section class="banner" aria-hidden="true">
+</section>
+
+<main id="main" tabindex="-1">
+    <section aria-labelledby="intro">
+      <h1 id="intro">Mental sundhed og vejledning til støtte og hjælp</h1>
+      <p>At tage hånd om sin mentale sundhed er en vigtig del af at trives og føle sig godt tilpas i hverdagen. Vi ved, at livet nogle gange kan være overvældende, og at det kan føles svært at tage det første skridt mod hjælp. Denne hjemmeside er her for at støtte dig, uanset hvor du er i processen.</p>
+      <p>Her kan du finde information om de mange muligheder for hjælp, behandling og støtte,  både hvis du selv oplever psykiske udfordringer, og hvis du er pårørende til nogen, der har brug for støtte.</p>
+      <p>Uanset om du lige er begyndt at mærke, at noget ikke er som det skal være, eller om du allerede har søgt hjælp før, er denne hjemmeside et sted, hvor du kan begynde at tage hånd om dig selv og din trivsel.</p>
+    </section>
+
+    <section aria-labelledby="start">
+      <h2 id="start">Hvad kan jeg gøre nu?</h2>
+      <div class="billede-tekst">
+        <img src="img/sol.jpg" alt="Solopgang som symbol på håb">
+        <div>
+          <p>Hvis du oplever psykiske udfordringer, er der flere muligheder for at få hjælp. Du kan starte hos din egen læge, som kan vurdere din situation og henvise dig videre. Der findes også psykologer, psykiatriske tilbud, pårørenderådgivning og anonyme hotlines.</p>
+          <a class="btn" href="hjaelp.html">Læs mere om hvad du kan gøre nu</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="behandling">
+      <h2 id="behandling">Behandling og støtte</h2>
+      <div class="billede-tekst">
+        <img src="img/kram.jpg" alt="To personer der krammer som symbol på støtte">
+        <div>
+          <p>Der findes mange former for behandling, afhængigt af dine behov. Det kan være samtaleterapi, medicin eller gruppeterapi. Du kan også have ret til støtte gennem jobcenteret, sygemelding, uddannelsesvejledning eller økonomiske ordninger.</p>
+          <a class="btn" href="behandling.html" aria-label="Læs mere om behandling og støtte">Læs mere</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="hverdagen">
+      <h2 id="hverdagen">Hverdagen med mentale udfordringer</h2>
+      <div class="billede-tekst">
+        <img src="img/Tree.jpg" alt="Et træ som symbol på vækst og stabilitet">
+        <div>
+          <p>At leve med mentale udfordringer kan kræve ændringer i hverdagen. Struktur, rutiner og stresshåndtering kan give mere ro og overskud. Mange har også gavn af fællesskaber eller netværk, hvor man kan dele erfaringer.</p>
+          <a class="btn" href="hverdagen.html" aria-label="Læs mere om hverdagen med mentale udfordringer">Læs mere</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="pårørende">
+      <h2 id="pårørende">For pårørende</h2>
+      <div class="billede-tekst">
+        <img src="img/snak.jpg" alt="To personer der taler sammen som symbol på støtte og håb">
+        <div>
+          <p>Pårørende spiller en vigtig rolle, men det kan være svært at vide, hvordan man bedst hjælper. Det er vigtigt også at passe på sig selv, søge støtte og bruge rådgivningstilbud.</p>
+          <a class="btn" href="paaroerende.html" aria-label="Læs mere om hvad du kan gøre som pårørende">Læs mere</a>
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer>
+    <p>Mental Sundhed</p>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const navMenu = document.getElementById('nav-menu');
+
+  burger.addEventListener('click', () => {
+    navMenu.classList.toggle('show');
+    const expanded = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', !expanded);
+  });
+</script>
+
+</body>
+</html>

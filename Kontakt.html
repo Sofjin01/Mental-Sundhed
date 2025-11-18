@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kontakt</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="kontakt">
+  <!-- Skip link (WCAG 2.4.1, 2.4.7) -->
+  <a href="#main" class="skip-link">Spring til hovedindhold</a>
+
+ <body class="forside">
+  <!--Skip link (WCAG 2.4.1, 2.4.7)-->
+  <a href="#main" class="skip-link">Spring til hovedindhold</a>
+
+<header>
+  <nav aria-label="Hovednavigation">
+    <a href="index.html">
+      <img class="logo" src="img/Hoved.png" alt="Mental Sundhed, logo">
+    </a>
+
+    <!-- Burger-menu ikon -->
+    <div class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <!-- Menu -->
+    <ul id="nav-menu">
+      <li><a href="index.html" >Forside</a></li>
+      <li><a href="hjaelp.html">Hjælp</a></li>
+      <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- INTRO -->
+    <section aria-labelledby="kontakt-intro" class="kontakt-intro">
+      <h1 id="kontakt-intro">Kontakt os</h1>
+      <p>Hvis du foretrækker at skrive til os, kan du bruge kontaktformularen herunder. Du behøver ikke vide præcis, hvad du skal spørge om, du kan skrive alt fra korte spørgsmål til længere beskeder om det, du oplever. Vi læser alle henvendelser med respekt og fortrolighed og vender tilbage til dig så hurtigt, vi kan. Vi bestræber os på at svare hurtigt, uanset om du skriver, ringer eller besøger os.</p>
+    </section>
+
+    <!-- KONTAKTINFO -->
+    <section aria-labelledby="kontakt-info" class="kontakt-info">
+      <h2 id="kontakt-info">Kontaktinformation</h2>
+        <div class="billede-tekst">
+        <div>
+          <p><strong>Telefon:</strong> 12 34 56 78</p>
+          <p><strong>E-mail:</strong> kontakt@mentalsundhed.dk</p>
+          <p><strong>Adresse:</strong> Ibagade 25, 1234 Kolding</p>
+        </div>
+        </div>
+    </section>
+
+    <!-- FORMULAR -->
+    <section aria-labelledby="kontakt-form" class="kontakt-form">
+      <h2 id="kontakt-form">Send os en besked</h2>
+      <form action="#" method="post" class="kontaktformular" novalidate>
+        
+        <label for="name">Navn <span aria-hidden="true">*</span></label>
+        <input type="text" id="name" name="name" required aria-required="true">
+
+        <label for="email">E-mail <span aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" required aria-required="true">
+
+        <label for="message">Besked <span aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+
+        <button type="submit" class="btn-send">Send besked</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mental Sundhed</p>
+  </footer>
+
+  <script>
+  const burger = document.getElementById('burger');
+  const navMenu = document.getElementById('nav-menu');
+
+  burger.addEventListener('click', () => {
+    navMenu.classList.toggle('show');
+    const expanded = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', !expanded);
+  });
+  </script>
+</body>
+</html>
